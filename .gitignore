@@ -1,0 +1,14 @@
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de entorno / configuración local
+.env
+
+# Archivos de sistema
+Thumbs.db
+.DS_Store
+
+# Archivos temporales de editores
+*.swp
+*.swo
